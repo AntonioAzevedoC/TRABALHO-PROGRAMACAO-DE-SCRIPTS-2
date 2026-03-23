@@ -1,0 +1,42 @@
+body {
+  background-color: lightgray;
+}
+
+.__tabuleiro {
+  display: grid;
+  flex: row;
+  border: 2px solid #333;
+  width: fit-content;
+}
+
+.__linha {
+  display: flex;
+}
+
+.__campo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+}
+
+.__campo.__preta {
+  background-color: brown;
+}
+
+.__peca {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: auto;
+  border: 2px solid grey;
+}
+
+.__branca {
+  background-color: #fff;
+}
+
+.__preta {
+  background-color: #000;
+}
